@@ -1,5 +1,13 @@
-- Reference
- - Cinematics
- - Combat
- - Narrative
- - Navigation
+- [Home](README.md)
+- [About](about.md)
+- Documentation
+  - How-To
+    - [UE5 - Rig a necklace](docs/usage.md)
+  - Reference
+    - Cinematics
+      - [Multi-Pipeline Production](https://github.com/GeneralUseOnly/Technical-Animation-Documentation/wiki/Cinematics)
+    - [Combat](https://github.com/GeneralUseOnly/Technical-Animation-Documentation/wiki/Combat)
+    - [Narrative](https://github.com/GeneralUseOnly/Technical-Animation-Documentation/wiki/Narrative)
+    - [Navigation](https://github.com/GeneralUseOnly/Technical-Animation-Documentation/wiki/Navigation)
+- [Contributing](CONTRIBUTING.md)
+- [License](LICENSE.md)
